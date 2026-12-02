@@ -57,5 +57,9 @@
   "homepage": "https://moyarich.github.io/pointer-bubble/",
   "bugs": {
     "url": "https://github.com/moyarich/pointer-bubble/issues"
+  },
+  "keywords": ["react", "map", "marker", "tooltip", "callout"],
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
