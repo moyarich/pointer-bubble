@@ -21,7 +21,7 @@ on:
         type: choice
         options: [auto, bump, package-json, exact]
         required: true
-        default: auto
+        default: package-json
       initial-version:
         description: "Version for a confirmed first release in auto mode (default 0.1.0)."
         type: string
