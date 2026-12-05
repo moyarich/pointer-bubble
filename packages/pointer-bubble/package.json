@@ -21,8 +21,14 @@
     },
     "./styles.css": "./dist/styles.css"
   },
-  "files": ["dist"],
-  "sideEffects": ["**/*.css", "./dist/index.js", "./dist/index.cjs"],
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "**/*.css",
+    "./dist/index.js",
+    "./dist/index.cjs"
+  ],
   "peerDependencies": {
     "react": ">=18.2.0"
   },
@@ -34,7 +40,7 @@
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "typescript": "^7.0.2",
-    "vite": "^8.2.2"
+    "vite": "^8.3.3"
   },
   "scripts": {
     "build": "vite build --config vite.config.ts && tsc -p tsconfig.build.json && node scripts/write-cjs-types.mjs",
@@ -51,5 +57,9 @@
   "homepage": "https://moyarich.github.io/pointer-bubble/",
   "bugs": {
     "url": "https://github.com/moyarich/pointer-bubble/issues"
+  },
+  "keywords": ["react", "map", "marker", "tooltip", "callout"],
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
